@@ -1,7 +1,7 @@
 function Footer() {
   return (
-    <footer className="w-full bg-white/80 backdrop-blur-sm shadow-inner mt-20 px-6">
-      <div className="w-full px-8 py-8 sm:px-12 lg:px-16 xl:px-20 flex flex-col lg:flex-row justify-between items-center text-sm text-gray-600 space-y-4 lg:space-y-0">
+    <footer className="w-full bg-white/80 backdrop-blur-sm shadow-inner px-6 dark:bg-black dark:text-white">
+      <div className="w-full px-8 py-8 sm:px-12 lg:px-16 xl:px-20 flex flex-col lg:flex-row justify-between items-center text-sm text-gray-600 space-y-4 lg:space-y-0 dark:text-white">
         <p>&copy; 2025 ClassSync. All rights reserved.</p>
         
         <div className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-6">
