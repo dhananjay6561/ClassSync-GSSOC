@@ -6,6 +6,7 @@ import TeacherDashboard from './pages/teacher/TeacherDashboard';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import ProtectedRoute from './components/ProtectedRoute';
 import DashboardLayout from './components/layout/DashboardLayout';
+import DarkModeButton from './components/ui/DarkModeButton';
 import ScheduleEditor from './pages/admin/ScheduleEditor';
 import ManageTeachersPage from './pages/admin/ManageTeachers';
 import ManageStudents from './pages/admin/ManageStudents';
@@ -116,7 +117,7 @@ function LandingPage() {
       <ParticleBackground />
       
       {/* Navigation */}
-      <nav className="relative z-10 px-4 sm:px-6 lg:px-8 py-4">
+      <nav className="relative z-10 px-4 sm:px-6 lg:px-8 py-4 dark:bg-gradient-to-r from-gray-600/30 to-black/40">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
          <div className="h-16 flex items-center justify-center border-b border-gray-100">
   <div
@@ -130,6 +131,8 @@ function LandingPage() {
     />
   </div>
 </div>
+<DarkModeButton />
+      
           
           <Link 
             to="/login"
@@ -142,16 +145,16 @@ function LandingPage() {
       </nav>
       
       {/* Main Content */}
-      <main className="relative z-10 px-4 sm:px-6 lg:px-8">
+      <main className="relative pb-20 z-10 px-4 sm:px-6 lg:px-8 dark:bg-gradient-to-r from-gray-600/30 to-black/40">
         <div className="max-w-4xl mx-auto text-center pt-16 sm:pt-24 lg:pt-32">
           {/* Hero Section */}
           <div className="space-y-8">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight dark:text-white">
               Smart School
               <span className="block text-indigo-600">Management System</span>
             </h1>
             
-            <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+            <p className="text-lg sm:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed dark:text-gray-100">
               Streamline teacher schedules, manage substitutions, and track leave applications 
               with our comprehensive school management platform.
             </p>
@@ -168,36 +171,35 @@ function LandingPage() {
           </div>
           
           {/* Features */}
-          <div className="pt-20 sm:pt-24">
+          <div className="pt-20 sm:pt-24 dark:text-white">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
-              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200">
+              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200 dark:bg-black">
                 <div className="flex justify-center mb-4">
                   <Calendar className="h-12 w-12 text-indigo-600" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">Schedule Management</h3>
-                <p className="text-gray-600">Efficiently organize and manage teacher schedules with our intuitive interface.</p>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2 dark:text-white">Schedule Management</h3>
+                <p className="text-gray-600 dark:text-gray-200">Efficiently organize and manage teacher schedules with our intuitive interface.</p>
               </div>
               
-              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200">
+              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200 dark:bg-black">
                 <div className="flex justify-center mb-4">
                   <Users className="h-12 w-12 text-indigo-600" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">Teacher Management</h3>
-                <p className="text-gray-600">Comprehensive teacher profiles and performance tracking in one place.</p>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2 dark:text-white">Teacher Management</h3>
+                <p className="text-gray-600 dark:text-gray-200">Comprehensive teacher profiles and performance tracking in one place.</p>
               </div>
               
-              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200">
+              <div className="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-200 dark:bg-black">
                 <div className="flex justify-center mb-4">
                   <BookOpen className="h-12 w-12 text-indigo-600" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">Leave & Substitutions</h3>
-                <p className="text-gray-600">Seamless leave application and substitution management system.</p>
+                <h3 className="text-xl font-semibold text-gray-900 mb-2 dark:text-white">Leave & Substitutions</h3>
+                <p className="text-gray-600 dark:text-gray-200">Seamless leave application and substitution management system.</p>
               </div>
             </div>
           </div>
         </div>
       </main>
-      
       <Footer/>
     </div>
   );
